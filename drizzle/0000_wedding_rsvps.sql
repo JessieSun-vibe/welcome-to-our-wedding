@@ -1,0 +1,7 @@
+CREATE TABLE wedding_rsvps (
+  receipt_id TEXT PRIMARY KEY NOT NULL,
+  guest_name TEXT NOT NULL CHECK(length(guest_name) BETWEEN 1 AND 50),
+  party_size INTEGER NOT NULL CHECK(party_size BETWEEN 1 AND 999),
+  submitted_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
